@@ -1,0 +1,5 @@
+channel,total_campaigns,ctr_pct,cvr_pct,total_ad_spend_rs,ad_revenue_rs,reported_avg_roas,true_realized_roas,margin_adjusted_poas
+Email,1343,10.39,9.88,3997488.04,8189331.58,2.75,2.05,0.56
+SMS,1340,10.1,9.84,3998607.54,7938649.32,2.71,1.99,0.54
+Social Media,1343,10.15,10.14,4110363.91,7990415.98,2.75,1.94,0.53
+App,1374,9.72,10.23,4213378.75,8075010.49,2.75,1.92,0.52

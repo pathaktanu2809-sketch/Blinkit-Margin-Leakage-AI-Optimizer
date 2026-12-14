@@ -1,0 +1,5 @@
+delivery_status,delay_reason,true_sla_bucket,total_orders,avg_variance_mins,avg_distance_km,avg_customer_rating,negative_feedback_count,revenue_at_stake_rs
+On Time,No Delay Logged,1. Early / Exact On-Time (<= 0m),1902,-2.47,2.71,3.35,613,1914935.15
+On Time,Traffic,2. Hidden Grace Buffer (1-5m Late),1568,3.02,2.72,3.32,521,1536948.9
+Slightly Delayed,Traffic,3. Moderate SLA Breach (6-15m Late),1037,10.52,2.74,3.39,340,1034945.64
+Significantly Delayed,Traffic,4. Severe SLA Breach (> 15m Late),493,22.84,2.69,3.33,168,485585.74

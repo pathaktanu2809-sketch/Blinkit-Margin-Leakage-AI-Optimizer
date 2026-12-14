@@ -1,0 +1,5 @@
+customer_segment,active_customers,avg_orders,avg_spend_rs,avg_days_between_orders,avg_recency_days,churned_90d_count,churn_rate_pct
+Regular,574,2.3,2368.06,172.6,201.0,413,71.95
+Premium,550,2.31,2309.08,161.4,211.9,384,69.82
+Inactive,518,2.3,2294.99,157.0,205.7,362,69.88
+New,530,2.31,2178.02,163.1,209.1,374,70.57

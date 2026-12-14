@@ -1,0 +1,12 @@
+product_id,product_name,category,units_sold,damaged_units,realized_revenue,gross_margin_rs,damaged_cost_rs,net_profit_rs,category_bleeder_rank
+33797,Pain Reliever,Pharmacy,9,5,7993.08,1598.62,3552.48,-1953.86,1
+945635,Pulses,Grocery & Staples,25,7,19472.5,2920.88,4634.45,-1713.57,1
+451933,Wheat Flour,Grocery & Staples,34,8,19343.96,2901.59,3868.79,-967.2,2
+461804,Sugar,Grocery & Staples,28,8,8699.32,1304.9,2112.69,-807.79,3
+287070,Wheat Flour,Grocery & Staples,36,8,15954.12,2393.12,3013.56,-620.44,4
+154179,Pain Reliever,Pharmacy,20,6,11657.4,2331.48,2797.78,-466.3,2
+490602,Sugar,Grocery & Staples,40,8,21978.8,3296.82,3736.4,-439.58,5
+317242,Pulses,Grocery & Staples,51,11,10105.65,1515.85,1852.7,-336.85,6
+284460,Potatoes,Fruits & Vegetables,23,8,11636.85,2909.21,3035.7,-126.49,1
+354409,Pulses,Grocery & Staples,27,5,8777.16,1316.57,1381.59,-65.02,7
+692985,Pulses,Grocery & Staples,28,5,5526.92,829.04,838.91,-9.87,8
